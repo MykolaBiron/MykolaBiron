@@ -2,13 +2,13 @@
 
 🎓 **B.Sc. Computer Science student at HAW Hamburg** 
 💼 **Working Student, Software Engineering @ Otto GmbH**  
-⚡ **Backend development, cloud infrastructure & networking**
+⚡ **Backend development and cloud infrastructure**
 
 ---
 
 ## 🧠 About Me
 
-I am a Computer Science student based in Hamburg with a strong interest in **backend engineering, distributed systems, networking, and cloud infrastructure**.
+I am a Computer Science student based in Hamburg with a strong interest in **backend engineering, distributed systems,  and cloud infrastructure**.
 
 At Otto GmbH I work on Java / Spring Boot backend services on AWS (ALB + CloudFront), analyze Kafka event data in Amazon Redshift, and build low-level Linux tooling in C++. Previously, as a research assistant at HAW Hamburg.
 
@@ -36,7 +36,6 @@ Visit my personal portfolio at https://mykolabiron.com/
 ## 🔍 Interests
 
 - 🌐 Backend web development with Java and Spring Boot
-- 🛰️ Networking: TCP/IP, BGP, IS-IS, VLANs, load balancing, CDN caching
 - ☁️ Cloud & distributed systems on AWS
 - 🐧 Linux internals: cgroups, network namespaces, raw sockets
 - 🤖 Applied machine learning and GenAI
