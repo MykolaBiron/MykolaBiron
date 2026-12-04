@@ -10,8 +10,6 @@
 
 I am a Computer Science student based in Hamburg with a strong interest in **backend engineering, distributed systems,  and cloud infrastructure**.
 
-At Otto GmbH I work on Java / Spring Boot backend services on AWS (ALB + CloudFront), analyze Kafka event data in Amazon Redshift, and build low-level Linux tooling in C++. Previously, as a research assistant at HAW Hamburg.
-
 ---
 Visit my personal portfolio at https://mykolabiron.com/
 
